@@ -44,8 +44,8 @@ export const featuredCards: FeaturedCard[] = [
       'ffmpeg',
     ],
     links: [
-      { label: 'Swirl Series on GitHub', href: 'https://github.com/julzcreations/swirl-series-automation', external: true },
-      { label: 'IG-Stats MCP on GitHub', href: 'https://github.com/julzcreations/ig-stats-cf', external: true },
+      { label: 'Swirl Series on GitHub', href: 'https://github.com/julieyuedev/swirl-series-automation', external: true },
+      { label: 'IG-Stats MCP on GitHub', href: 'https://github.com/julieyuedev/ig-stats-cf', external: true },
       { label: '@jellieglass on Instagram', href: 'https://www.instagram.com/jellieglass', external: true },
     ],
     image: {

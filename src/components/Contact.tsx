@@ -22,12 +22,12 @@ export default function Contact() {
         </li>
         <li>
           <a
-            href="https://github.com/julzcreations"
+            href="https://github.com/julieyuedev"
             target="_blank"
             rel="noopener noreferrer"
             className="text-ink underline-offset-4 transition-colors hover:text-sky hover:underline"
           >
-            github.com/julzcreations
+            github.com/julieyuedev
           </a>
         </li>
         <li>
